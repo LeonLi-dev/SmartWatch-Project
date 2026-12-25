@@ -1,0 +1,13 @@
+# Keil 编译产生的文件
+*.o
+*.crf
+*.axf
+*.map
+*.d
+*.dep
+*.lnp
+*.lst
+
+# 个人界面配置和调试日志
+*.uvguix.*
+JLinkLog.txt
